@@ -1,0 +1,137 @@
+<!-- PMR program chooser: paste this whole block into a GHL Custom Code / HTML element -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+.pmr{--navy:#050b16;--navy2:#0b1a33;--blue:#2b8cff;--glow:#38a3ff;--ink:#eaf3ff;--mute:#9fb6d3;
+  font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);
+  background:radial-gradient(ellipse 80% 50% at 50% 0%,#12305c 0%,rgba(5,11,22,0) 70%),var(--navy);
+  padding:72px max(16px,4vw) 64px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow:hidden}
+.pmr *{box-sizing:border-box;margin:0;padding:0}
+.pmr img{max-width:100%;display:block}
+.pmr .wrap{max-width:1180px;margin:0 auto}
+.pmr .eyebrow{text-align:center;font-weight:800;font-size:13px;letter-spacing:.28em;color:#cfe6ff;text-transform:uppercase}
+.pmr .eyebrow i{display:inline-block;width:28px;height:3px;background:var(--blue);vertical-align:middle;margin:0 12px;border-radius:2px}
+.pmr h1{text-align:center;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(34px,5.2vw,64px);line-height:1.02;margin-top:18px;text-wrap:balance}
+.pmr h1 span{color:var(--glow);text-shadow:0 0 30px rgba(56,163,255,.45)}
+.pmr .lede{text-align:center;color:var(--mute);font-size:clamp(16px,1.6vw,19px);max-width:620px;margin:18px auto 0;font-weight:500}
+.pmr .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.pmr .card{position:relative;background:linear-gradient(180deg,#0c1d39 0%,#081428 100%);border:1.5px solid rgba(56,163,255,.35);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0;
+  box-shadow:0 0 0 1px rgba(56,163,255,.08),0 24px 60px rgba(0,0,0,.45);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.pmr .card:hover{transform:translateY(-4px);border-color:var(--glow);box-shadow:0 0 40px rgba(56,163,255,.35),0 24px 60px rgba(0,0,0,.5)}
+.pmr .cover{aspect-ratio:16/9;width:100%;object-fit:cover;border-bottom:1.5px solid rgba(56,163,255,.35)}
+.pmr .tag{align-self:flex-start;margin-bottom:14px;background:rgba(5,11,22,.86);border:1.5px solid var(--glow);color:#fff;font-weight:800;font-size:12px;letter-spacing:.18em;padding:7px 12px;border-radius:999px;text-transform:uppercase}
+.pmr .body{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
+.pmr .goal{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--glow)}
+.pmr h2{font-weight:900;font-size:clamp(24px,2.4vw,30px);line-height:1.15;margin-top:8px;text-wrap:balance}
+.pmr .for{color:var(--mute);font-size:15.5px;margin-top:10px;font-weight:500}
+.pmr h3{font-size:12.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#cfe6ff;margin:24px 0 12px}
+.pmr ul{list-style:none;display:grid;gap:10px}
+.pmr li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;font-weight:600;line-height:1.4}
+.pmr li svg{flex:none;width:20px;height:20px;color:#fff;background:var(--blue);border-radius:50%;padding:2px;margin-top:1px;box-shadow:0 0 12px rgba(56,163,255,.6)}
+.pmr .fit li svg{background:transparent;color:var(--glow);box-shadow:none;border:1.5px solid var(--glow)}
+.pmr .fit li{font-weight:500;color:#d7e6f8}
+.pmr .cta{margin-top:auto;padding-top:28px}
+.pmr .btn{display:block;text-align:center;text-decoration:none;color:#fff;font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;
+  background:linear-gradient(180deg,#3aa0ff,#1769e0);padding:18px 20px;border-radius:14px;box-shadow:0 0 30px rgba(56,163,255,.55),0 6px 0 #0c4aa3;transition:transform .15s ease,box-shadow .15s ease}
+.pmr .btn:hover{transform:translateY(2px);box-shadow:0 0 40px rgba(56,163,255,.75),0 4px 0 #0c4aa3}
+.pmr .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pmr .card.acc{border-color:rgba(56,163,255,.6)}
+.pmr .guide{margin-top:56px;border:1.5px solid rgba(56,163,255,.3);border-radius:20px;background:rgba(11,26,51,.6);padding:34px 30px}
+.pmr .guide h4{text-align:center;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px)}
+.pmr .guide h4 span{color:var(--glow)}
+.pmr .pick{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.pmr .pick a{display:flex;gap:18px;align-items:center;text-decoration:none;color:var(--ink);background:#081428;border:1.5px solid rgba(56,163,255,.25);border-radius:16px;padding:18px 20px;min-width:0;transition:border-color .2s ease,background .2s ease}
+.pmr .pick a:hover{border-color:var(--glow);background:#0c1d39}
+.pmr .pick img{width:92px;flex:none;filter:drop-shadow(0 0 14px rgba(56,163,255,.45))}
+.pmr .pick b{display:block;font-weight:800;font-size:16.5px;line-height:1.3}
+.pmr .pick small{display:block;color:var(--mute);font-size:14.5px;font-weight:500;margin-top:4px}
+.pmr .pick em{font-style:normal;color:var(--glow);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;display:inline-block;margin-top:8px}
+.pmr .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin-top:44px;color:var(--mute);font-weight:700;font-size:14px;letter-spacing:.04em;text-align:center}
+.pmr .trust b{color:#fff;font-weight:900}
+.pmr .quick{display:none}
+.pmr .card{scroll-margin-top:16px}
+/* tablets: keep the two programs side by side, tighter */
+@media (max-width:1023px){
+ .pmr{padding:56px 20px 52px}
+ .pmr .grid{gap:18px;margin-top:40px}
+ .pmr .body{padding:22px 20px 24px}
+ .pmr h2{font-size:24px}
+ .pmr li,.pmr .for{font-size:14.5px}
+ .pmr .goal{font-size:12px}
+ .pmr .btn{font-size:15px;padding:16px 12px}
+ .pmr .guide{padding:28px 20px}
+ .pmr .pick{gap:16px}
+ .pmr .pick a{flex-direction:column;align-items:flex-start;gap:10px}
+ .pmr .pick img{width:84px}
+}
+/* phones: stack, add quick jump buttons */
+@media (max-width:699px){
+ .pmr{padding:44px 16px 44px}
+ .pmr .grid,.pmr .pick{grid-template-columns:1fr}
+ .pmr .grid{gap:22px;margin-top:28px}
+ .pmr .quick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+ .pmr .quick a{display:flex;flex-direction:column;justify-content:center;min-height:64px;text-align:center;text-decoration:none;color:#fff;font-weight:800;font-size:15px;line-height:1.25;
+   background:#0c1d39;border:1.5px solid var(--glow);border-radius:14px;padding:10px 8px;box-shadow:0 0 18px rgba(56,163,255,.3)}
+ .pmr .quick small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--glow);margin-bottom:2px}
+ .pmr .pick a{flex-direction:row;align-items:center}
+ .pmr .pick img{width:76px}
+ .pmr .eyebrow{font-size:11px;letter-spacing:.22em}
+ .pmr .eyebrow i{width:18px;margin:0 8px}
+ .pmr .trust{gap:8px 20px;font-size:13px}
+}
+@media (hover:none){.pmr .card:hover{transform:none}.pmr .btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.pmr .card,.pmr .btn{transition:none}.pmr .card:hover{transform:none}}
+</style>
+<section class="pmr">
+ <div class="wrap">
+  <div class="eyebrow"><i></i>Project Management Revolution<i></i></div>
+  <h1>What's your <span>next move?</span></h1>
+  <p class="lede">Two programs built for two different goals. Pick the one that matches where you are today.</p>
+  <nav class="quick" aria-label="Jump to a program">
+   <a href="#pmr-launchpad"><small>I want to</small>Learn PM the right way</a>
+   <a href="#pmr-accelerator"><small>I want to</small>Land a PM role</a>
+  </nav>
+
+  <div class="grid">
+   <article class="card lp" id="pmr-launchpad">
+    <img class="cover" src="https://cdn.jsdelivr.net/gh/korgix3000/pmr@c5f68a815ca5f329dd93dc39c890f76d5b1027be/pickyourgoal/launchpad-cover.jpg" width="1100" height="619" alt="The PM Launchpad">
+    <div class="body">
+     <span class="tag">Start here</span>
+     <div class="goal">My goal: learn project management the right way</div>
+     <h2>The PM Launchpad</h2>
+     <p class="for">A low-pressure way to start. Master Agile and Waterfall fundamentals without guessing.</p>
+     <h3>Best if you</h3>
+     <ul class="fit"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Are new to project management or thinking about switching careers</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Want to try it out before committing to a bigger program</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Work as a coordinator or analyst and want solid foundations</span></li></ul>
+     <h3>What you get</h3>
+     <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nick's roadmap to getting there</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>20+ hours of video lessons on PM basics</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ready-made Agile and Waterfall templates</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly 1 hour live Q&amp;A calls with Nick</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Monthly live workshop: real projects, role play, resume and interview coaching</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>24/7 community support, plus support calls and perks</span></li></ul>
+     <div class="cta"><a class="btn" href="https://projectmanagementrevolution.com/pmlaunchpad">Explore the Launchpad</a></div>
+    </div>
+   </article>
+
+   <article class="card acc" id="pmr-accelerator">
+    <img class="cover" src="https://cdn.jsdelivr.net/gh/korgix3000/pmr@c5f68a815ca5f329dd93dc39c890f76d5b1027be/pickyourgoal/accelerator-cover.jpg" width="1100" height="619" alt="The PM Accelerator">
+    <div class="body">
+     <span class="tag">Go all in</span>
+     <div class="goal">My goal: land a project manager role</div>
+     <h2>The PM Accelerator</h2>
+     <p class="for">Get coached step by step until you land the role, with hands-on simulations and 1-on-1 time with Nick.</p>
+     <h3>Best if you</h3>
+     <ul class="fit"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Are a nurse, coordinator, executive assistant, IT support or QA specialist ready to move into PM</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Feel stuck, underpaid or overlooked and want a clear plan</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Want your resume rebuilt, your interviews rehearsed and a coach in your corner</span></li></ul>
+     <h3>What you get</h3>
+     <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nick's advanced career roadmap to six figures</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>50+ hours of live Waterfall and Agile simulations</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Complete PM toolkit, playbooks and executive templates</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly 1-on-1 and live coaching calls with Nick</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Simulator workshops: enterprise projects, mock interviews, resume rebuild, career placement coaching</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>24/7 elite peer network, VIP support and a virtual interview simulator</span></li></ul>
+     <div class="cta"><a class="btn" href="https://projectmanagementrevolution.com/">Explore the Accelerator</a></div>
+    </div>
+   </article>
+  </div>
+
+  <div class="guide">
+   <h4>Still <span>deciding?</span></h4>
+   <div class="pick">
+    <a href="https://projectmanagementrevolution.com/pmlaunchpad"><img src="https://cdn.jsdelivr.net/gh/korgix3000/pmr@c5f68a815ca5f329dd93dc39c890f76d5b1027be/pickyourgoal/launchpad-logo.webp" alt=""><div><b>Choose the Launchpad</b><small>if you want to learn the fundamentals first, at your own pace, with live support.</small><em>Explore the Launchpad</em></div></a>
+    <a href="https://projectmanagementrevolution.com/"><img src="https://cdn.jsdelivr.net/gh/korgix3000/pmr@c5f68a815ca5f329dd93dc39c890f76d5b1027be/pickyourgoal/accelerator-logo.webp" alt=""><div><b>Choose the Accelerator</b><small>if you want hands-on practice and personal coaching until you land the role.</small><em>Explore the Accelerator</em></div></a>
+   </div>
+  </div>
+
+  <div class="trust"><span><b>18 years</b> in project management</span><span><b>500+</b> projects</span><span><b>700+</b> people managed</span><span><b>500+</b> interviews</span><span>Featured in <b>Forbes, CNBC, MSNBC, ABC</b> and more</span></div>
+ </div>
+</section>
