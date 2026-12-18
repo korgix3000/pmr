@@ -1,0 +1,20 @@
+<style>
+#pmr-lp .why-card{max-width:860px;margin:0 auto;padding:44px 44px 40px;border-left:4px solid var(--blue)}
+#pmr-lp .why-card .eyebrow{margin-bottom:16px}
+#pmr-lp .why-card .lead{font-size:clamp(20px,2.4vw,26px);font-weight:800;color:var(--hi);line-height:1.35;margin:0 0 18px;text-wrap:balance}
+#pmr-lp .why-card p{font-size:17px}
+#pmr-lp .why-card .sig{margin:22px 0 0;font-weight:800;color:var(--hi)}
+#pmr-lp .why-card .sig span{display:block;font-weight:600;font-size:14px;color:var(--mut)}
+@media (max-width:640px){#pmr-lp .why-card{padding:30px 22px 28px}#pmr-lp .why-card p{font-size:16px}}
+</style>
+<script>
+(function(){
+var h=[].filter.call(document.querySelectorAll('#pmr-lp h2'),function(e){return /Nick Stekovic/.test(e.textContent)})[0];
+if(!h||document.getElementById('pmr-why'))return;
+var sec=h.closest('section');
+[].forEach.call(sec.querySelectorAll('p'),function(p){if(/He started the Launchpad/.test(p.textContent))p.textContent='Today he helps aspiring professionals learn from his early mistakes so they can build a project management career faster than he did.'});
+var s=document.createElement('section');s.id='pmr-why';s.style.paddingTop='0';
+s.innerHTML='<div class="wrap"><div class="card why-card"><p class="eyebrow">Why I started the PM Launchpad</p><p class="lead">Because I was tired of bloated, overpriced courses that leave beginners more confused than when they started.</p><p>Breaking into project management has become overcomplicated and expensive. It doesn\'t have to be either.</p><p style="margin:0">This is practical PM training without the fluff, taught by someone who has actually done the job for 18 years. It\'s built for career changers from any industry who want a simple, repeatable system to master the basics and build real confidence, not another textbook theory dump.</p><p class="sig">Nick Stekovic<span>Founder, Project Management Revolution</span></p></div></div>';
+sec.parentNode.insertBefore(s,sec.nextSibling);
+})();
+</script>
