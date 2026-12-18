@@ -63,7 +63,7 @@ def build(plan,vii,fn,vn=False):
 <div class="co-intro">
 <p class="eyebrow">Project Management Accelerator</p>
 <h1 style="text-align:left">Become a $100K+ PM</h1>
-<p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role. We write your resume, train you for interviews, and coach you until you land the job.</p>
+<p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role. A full 12-month program: we write your resume, train you for interviews, and coach you every week for a year.</p>
 </div>
 <div class="co-form">
 <div class="coform" id="pmr-checkout"></div>
@@ -93,8 +93,8 @@ def build(plan,vii,fn,vn=False):
 <p class="eyebrow center">Our guarantee</p>
 <p>When I'm buying stuff, I'd like to know what I'm buying before I commit to it, so having a solid guarantee always gives more confidence in the product.</p>
 <p>Like my dad says, "Whatever you're offering you've got to justify it by standing behind it 100%, otherwise what's the point!"</p>
-<p>So here's what I'm proposing: if you attend all weekly calls in the first 90 days, you go through all of the modules, you start applying for jobs and you're not getting any interviews, I, Nick Stekovic, and the team will personally work with you until you land the job.</p>
-<p style="margin:0">We believe this type of guarantee is much greater than anything currently offered on the market, because after all, this is your goal!</p>
+<p>The Accelerator is a full 12-month program. So here's what I'm proposing: if you attend your weekly calls for the full year, you go through all of the modules, and you're actively applying for jobs, and you still haven't landed a project manager role by the end of your 12 months, I, Nick Stekovic, and the team will sit down with you, review where you are, and agree on a plan to keep working together until you get there.</p>
+<p style="margin:0">After all, landing the job is the whole goal.</p>
 </div></div></section>'''
     tail='''<script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
 <script>
