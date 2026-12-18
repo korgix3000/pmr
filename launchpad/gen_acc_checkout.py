@@ -12,7 +12,7 @@ inc=[("Welcome onboarding call","We'll look at your current life and devise a pl
 ("Weekly LIVE workshop and Q&A","Interact with Nick on a weekly basis: ask questions, get help, and join LIVE workshop sessions walking you step by step through a typical day as a project manager, and through all project phases from Waterfall to Agile.",None),
 ("132 hours of weekly workshop and Q&A calls","Previously recorded weekly workshop and Q&A calls related to the program, with Nick sharing his experience on projects, resumes, interviews and personality mastery.",None),
 ("Full MS Project 2021 license ($670 value)","A lifetime license for Microsoft Project 2021 so you can practice all of the simulated projects we have prepared for you in this program, and master the tool used 99% of the time in project management.",None),
-("How to: resume, interview, land a job",None,["3 hrs 1-on-1 resume writing by our team","3 hrs 1-on-1 interview coaching and job preparation","1 hr of job applications","12 guided modules on how and where to apply for jobs","How to write resumes using AI and Nick's 18-year experience to get interviews","Close interviews by mastering psychology, personalities and the art of persuasion"])]
+("We write your resume and train you for interviews","Our team writes your resume with you, then coaches you 1-on-1 until you're ready to walk into any PM interview:",["3 hrs 1-on-1 resume writing by our team","3 hrs 1-on-1 interview coaching and job preparation","1 hr of job applications","12 guided modules on how and where to apply for jobs","How to write resumes using AI and Nick's 18-year experience to get interviews","Close interviews by mastering psychology, personalities and the art of persuasion"])]
 VN=("24/7 Virtual Nick","An AI trained on almost everything Nick knows about project management. Ask it anything, day or night, and get answers built on his 18 years of real projects.",None)
 VII=("Virtual interactive interviews","Practice answering real PM interview questions face-to-face with an interactive AI avatar so you build real confidence before talking to hiring managers.",None)
 mods=[("1. Theory and hands-on training",[
@@ -63,7 +63,7 @@ def build(plan,vii,fn,vn=False):
 <div class="co-intro">
 <p class="eyebrow">Project Management Accelerator</p>
 <h1 style="text-align:left">Become a $100K+ PM</h1>
-<p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role, with Nick and the team coaching you until you land the job.</p>
+<p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role. We write your resume, train you for interviews, and coach you until you land the job.</p>
 </div>
 <div class="co-form">
 <div class="coform" id="pmr-checkout"></div>
