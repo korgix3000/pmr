@@ -1,0 +1,240 @@
+<div id="pmr-lp">
+<style>
+#pmr-lp{--bg:#0a1833;--bg2:#0c1d3d;--card:rgba(15,34,68,.78);--line:rgba(56,163,255,.30);--blue:#38a3ff;--blue2:#1f7fe0;--txt:#d6e7fb;--hi:#f2f8ff;--mut:#9ab8da;
+font-family:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--txt);line-height:1.6;
+background:radial-gradient(70% 700px at 50% 0%,#1b4380 0%,rgba(27,67,128,0) 70%),radial-gradient(60% 600px at 15% 38%,rgba(36,90,170,.35) 0%,rgba(0,0,0,0) 70%),radial-gradient(60% 700px at 85% 62%,rgba(36,90,170,.30) 0%,rgba(0,0,0,0) 70%),radial-gradient(70% 700px at 50% 92%,rgba(36,90,170,.30) 0%,rgba(0,0,0,0) 70%),linear-gradient(180deg,#0c1f40 0%,#0a1934 40%,#091630 75%,#081429 100%);
+width:100vw;margin-left:calc(50% - 50vw);overflow:hidden}
+#pmr-lp *{box-sizing:border-box}
+#pmr-lp .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+#pmr-lp section{padding:72px 0}
+#pmr-lp .eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+#pmr-lp h1,#pmr-lp h2,#pmr-lp h3{color:var(--hi);margin:0;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+#pmr-lp h1{font-size:clamp(32px,5vw,54px);font-weight:900}
+#pmr-lp h2{font-size:clamp(26px,3.4vw,40px);font-weight:900;text-transform:uppercase}
+#pmr-lp h3{font-size:19px;font-weight:800}
+#pmr-lp p{margin:0 0 14px}
+#pmr-lp .hl{color:var(--blue)}
+#pmr-lp .center{text-align:center}
+#pmr-lp .lede{font-size:19px;color:var(--txt);max-width:720px;margin:18px auto 0}
+#pmr-lp .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#45adff,#1f7fe0);color:#fff !important;text-decoration:none;font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:17px;padding:20px 36px;border-radius:14px;box-shadow:0 14px 40px rgba(56,163,255,.35),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .15s,box-shadow .15s}
+#pmr-lp .btn:hover{transform:translateY(-2px);box-shadow:0 18px 50px rgba(56,163,255,.5)}
+#pmr-lp .btn svg{width:20px;height:20px}
+#pmr-lp .price-line{font-size:17px;color:var(--hi);font-weight:600;margin:22px 0 14px}
+#pmr-lp .price-line b{color:var(--blue)}
+#pmr-lp .micro{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:16px;font-size:14px;color:var(--mut)}
+#pmr-lp .micro span::before{content:"✓";color:var(--blue);font-weight:900;margin-right:7px}
+#pmr-lp .card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35),0 0 50px rgba(56,163,255,.06)}
+/* hero */
+#pmr-lp .hero{padding:64px 0 56px;text-align:center}
+#pmr-lp .brand{font-size:12px;font-weight:800;letter-spacing:.22em;color:#cfe6ff;opacity:.85;margin-bottom:22px}
+#pmr-lp .vsl{max-width:860px;margin:34px auto 0;padding:10px;border-radius:20px}
+#pmr-lp .vsl .slot{border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#06101f}
+#pmr-lp .vsl .slot > *{width:100% !important;max-width:100% !important}
+/* press strip */
+#pmr-lp .press{padding:26px 0;border-top:1px solid rgba(56,163,255,.15);border-bottom:1px solid rgba(56,163,255,.15);background:rgba(6,14,30,.35)}
+#pmr-lp .press .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 40px}
+#pmr-lp .press img{height:30px;width:auto;opacity:.85;filter:grayscale(1) brightness(1.6)}
+#pmr-lp .press .lbl{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--mut)}
+/* two col */
+#pmr-lp .two{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+#pmr-lp .two > *{min-width:0}
+/* features */
+#pmr-lp .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+#pmr-lp .feat{padding:26px 24px}
+#pmr-lp .feat .n{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(56,163,255,.14);border:1px solid rgba(56,163,255,.4);color:var(--blue);font-weight:900;margin-bottom:16px}
+#pmr-lp .feat p{color:var(--mut);font-size:15px;margin:8px 0 0}
+#pmr-lp .feat.wide{grid-column:span 3;display:flex;gap:20px;align-items:center}
+#pmr-lp .feat.wide .n{margin:0;flex:none}
+#pmr-lp .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#pmr-lp .chips span{border:1px solid var(--line);background:rgba(56,163,255,.08);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700;color:var(--hi)}
+#pmr-lp .shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.45)}
+#pmr-lp .shot img{display:block;width:100%;height:auto}
+/* who */
+#pmr-lp .who{padding:26px 24px}
+#pmr-lp .who .tag{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin-bottom:10px}
+#pmr-lp .who p{margin:0;font-size:15.5px}
+/* offer */
+#pmr-lp .offer{max-width:760px;margin:40px auto 0;padding:38px 34px;text-align:center;position:relative}
+#pmr-lp .offer .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#45adff,#1f7fe0);color:#fff;font-weight:800;font-size:12px;letter-spacing:.14em;padding:7px 16px;border-radius:999px;white-space:nowrap}
+#pmr-lp .offer .amt{font-size:64px;font-weight:900;color:var(--hi);line-height:1}
+#pmr-lp .offer .amt small{font-size:22px;font-weight:700;color:var(--mut)}
+#pmr-lp .offer ul{list-style:none;padding:0;margin:26px auto 28px;max-width:520px;text-align:left}
+#pmr-lp .offer li{padding:9px 0 9px 34px;position:relative;border-bottom:1px solid rgba(56,163,255,.12);color:var(--hi)}
+#pmr-lp .offer li::before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;border-radius:6px;background:rgba(56,163,255,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338a3ff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+/* nick */
+#pmr-lp .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+#pmr-lp .stat{padding:16px 14px;text-align:center}
+#pmr-lp .stat b{display:block;font-size:26px;font-weight:900;color:var(--hi);line-height:1.1}
+#pmr-lp .stat span{font-size:12.5px;color:var(--mut);font-weight:600}
+/* testimonials */
+#pmr-lp .vids{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+#pmr-lp .vids > div{padding:8px;border-radius:16px}
+#pmr-lp .vids .slot{border-radius:10px;overflow:hidden}
+#pmr-lp .masonry{columns:3;column-gap:16px;margin-top:22px}
+#pmr-lp .masonry img{width:100%;display:block;margin:0 0 16px;border-radius:12px;break-inside:avoid;border:1px solid rgba(56,163,255,.2)}
+#pmr-lp .sub{color:var(--mut);max-width:680px;margin:12px auto 0;font-size:16.5px}
+/* final */
+#pmr-lp .final{padding:80px 0 96px;text-align:center}
+#pmr-lp .final .card{padding:48px 28px;background:linear-gradient(180deg,rgba(28,70,140,.55),rgba(15,34,68,.8))}
+#pmr-lp .sticky{display:none}
+@media (max-width:900px){
+ #pmr-lp .two{grid-template-columns:1fr;gap:30px}
+ #pmr-lp .grid3{grid-template-columns:1fr 1fr}
+ #pmr-lp .feat.wide{grid-column:span 2}
+ #pmr-lp .masonry{columns:2}
+}
+@media (max-width:640px){
+ #pmr-lp section{padding:52px 0}
+ #pmr-lp .hero{padding:40px 0 44px}
+ #pmr-lp .grid3,#pmr-lp .vids{grid-template-columns:1fr}
+ #pmr-lp .feat.wide{grid-column:span 1;display:block}
+ #pmr-lp .feat.wide .n{margin-bottom:16px}
+ #pmr-lp .stats{grid-template-columns:repeat(2,1fr)}
+ #pmr-lp .btn{width:100%;padding:18px 20px;font-size:16px}
+ #pmr-lp .offer{padding:34px 20px}
+ #pmr-lp .offer .amt{font-size:52px}
+ #pmr-lp .masonry{columns:1}
+ #pmr-lp .press img{height:24px}
+ #pmr-lp .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(8,20,41,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);gap:12px;align-items:center}
+ #pmr-lp .sticky .t{font-size:12.5px;color:var(--mut);line-height:1.3;flex:1}
+ #pmr-lp .sticky .t b{color:var(--hi);display:block;font-size:14px}
+ #pmr-lp .sticky .btn{width:auto;padding:13px 16px;font-size:13.5px;border-radius:12px}
+ #pmr-lp .final{padding-bottom:120px}
+}
+</style>
+
+<!-- HERO -->
+<section class="hero"><div class="wrap">
+  <div class="brand">PROJECT MANAGEMENT REVOLUTION</div>
+  <p class="eyebrow">The PM Launchpad</p>
+  <h1>Master <span class="hl">Agile &amp; Waterfall</span> fundamentals without guessing</h1>
+  <p class="lede">Your $69/month on-ramp to project management: 20+ hours of training, templates, homework and weekly live Q&amp;As with Nick Stekovic.</p>
+  <div class="vsl card"><div class="slot" id="pmr-vsl"></div></div>
+  <p class="price-line">Start with a <b>7-day free trial</b>, then just <b>$69/month</b></p>
+  <a class="btn" href="https://whop.com/checkout/plan_WIY7rzmM0HJyq">Start my free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="micro"><span>Taught by an 18-year project manager</span><span>Weekly live Q&amp;A with Nick</span><span>Agile &amp; Waterfall templates</span></div>
+</div></section>
+
+<!-- PRESS STRIP -->
+<div class="press"><div class="wrap row">
+  <span class="lbl">AS FEATURED IN</span>
+  <img alt="Forbes" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/66224792c2107c60bed42426.png">
+  <img alt="ABC" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/6622497a424438289610adce.png">
+  <img alt="International Business Times" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/662247d7424438105710abbe.png">
+  <img alt="New York Weekly" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/662248119fa1bd57b1b514f1.png">
+  <img alt="News Break" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/6622498bc2107c95e3d42661.png">
+  <img alt="Khaleej Times" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/UMpJWdVhEp0JgOBuE2aw/media/66224b7ec2107c15e7d42708.png">
+</div></div>
+
+<!-- WHY -->
+<section><div class="wrap two">
+  <div>
+    <p class="eyebrow">Why this exists</p>
+    <h2>Big programs ask for $5K to $10K before you've tested the waters</h2>
+  </div>
+  <div>
+    <p>Breaking into project management, or leveling up how you manage work, can feel overwhelming when you haven't learned the core terms or seen how real projects actually run.</p>
+    <p>The PM Launchpad gives you a clear, low-pressure starting point. You learn the essential theory of Agile and Waterfall, put it into practice with guided exercises and homework, get your questions answered live by Nick every week, and see real project walkthroughs from the Accelerator program.</p>
+    <p style="color:var(--hi);font-weight:700;margin:0">Practical PM training without the fluff, from someone who has done the job for 18 years.</p>
+  </div>
+</div></section>
+
+<!-- WHAT YOU GET -->
+<section><div class="wrap">
+  <div class="center"><p class="eyebrow">What you get for $69/month</p><h2>Everything inside the Launchpad</h2></div>
+  <div class="grid3">
+    <div class="card feat"><div class="n">01</div><h3>Nick's roadmap to getting there</h3><p>A clear step-by-step path showing what to focus on first, so you aren't piecing together random advice.</p></div>
+    <div class="card feat"><div class="n">02</div><h3>Full video course, 20+ hours</h3><p>Practical training on core PM concepts, lifecycles and methodologies.</p></div>
+    <div class="card feat"><div class="n">03</div><h3>Agile &amp; Waterfall templates</h3><p>Ready-to-use templates so you can follow along without starting from a blank page.</p></div>
+    <div class="card feat"><div class="n">04</div><h3>Weekly 1-hour live Q&amp;A with Nick</h3><p>Bring your questions, blockers and homework straight to Nick every week.</p></div>
+    <div class="card feat"><div class="n">05</div><h3>Monthly 1-hour live workshop</h3><p>Real projects, role plays, resume writing and interview coaching, with walkthroughs from the Accelerator.</p></div>
+    <div class="card feat"><div class="n">06</div><h3>24/7 community support</h3><p>Learn alongside fellow beginners, career switchers and practitioners.</p></div>
+    <div class="card feat wide"><div class="n">07</div><div><h3>Free support calls, merchandise and perks</h3><p>Extra community perks and bonus touchpoints as you grow.</p></div></div>
+  </div>
+</div></section>
+
+<!-- HOW IT WORKS -->
+<section><div class="wrap two">
+  <div class="shot"><img alt="The PM Launchpad" src="https://files.leadconnectorhq.com/file/6b22becc96391cdf19276e44/thepmlaunchpad.jpeg"></div>
+  <div>
+    <p class="eyebrow">Exercises, homework &amp; real walkthroughs</p>
+    <h2>Theory that actually sticks</h2>
+    <p style="margin-top:16px">Reading theory isn't enough. You'll work through structured exercises and homework that reinforce Agile and Waterfall in plain English, paired with walkthroughs of real project scenarios so you see how theory connects to real work.</p>
+    <div class="chips"><span>Project charters</span><span>WBS &amp; schedules</span><span>Stakeholder alignment</span><span>Status updates</span><span>Change requests</span></div>
+  </div>
+</div></section>
+
+<!-- WHO -->
+<section><div class="wrap">
+  <div class="center"><p class="eyebrow">Who it's for</p><h2>Built for career changers from any industry</h2></div>
+  <div class="grid3">
+    <div class="card who"><div class="tag">Beginners</div><p>You want a structured, approachable starting point in project management before committing to intensive career placement or coaching.</p></div>
+    <div class="card who"><div class="tag">Careful buyers</div><p>You want to experience Nick's teaching, templates and live Q&amp;As for $69/month before considering a bigger program.</p></div>
+    <div class="card who"><div class="tag">Coordinators &amp; analysts</div><p>You want to understand Agile, Waterfall and core PM artifacts to perform better and move closer to a PM role.</p></div>
+  </div>
+</div></section>
+
+<!-- OFFER -->
+<section id="pmr-offer"><div class="wrap">
+  <div class="center"><p class="eyebrow">Start today</p><h2>One simple plan</h2></div>
+  <div class="card offer">
+    <div class="badge">7-DAY FREE TRIAL</div>
+    <p class="eyebrow" style="margin-top:6px">The PM Launchpad</p>
+    <div class="amt">$69<small>/month</small></div>
+    <p style="color:var(--mut);margin:10px 0 0">after your 7-day free trial</p>
+    <ul>
+      <li>Nick's step-by-step roadmap</li>
+      <li>20+ hours of project management training</li>
+      <li>Agile &amp; Waterfall templates</li>
+      <li>Weekly 1-hour live Q&amp;A with Nick</li>
+      <li>Monthly 1-hour live workshop</li>
+      <li>24/7 community support</li>
+      <li>Free support calls, merchandise and perks</li>
+    </ul>
+    <a class="btn" href="https://whop.com/checkout/plan_WIY7rzmM0HJyq">Start my free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></section>
+
+<!-- NICK -->
+<section><div class="wrap two">
+  <div class="shot"><img alt="Nick Stekovic" src="https://files.leadconnectorhq.com/file/68bfb976a2027bada6629583/nickstekovicmainpage4.png"></div>
+  <div>
+    <p class="eyebrow">Your coach</p>
+    <h2>Who's Nick Stekovic?</h2>
+    <p style="margin-top:16px">From Toronto, Canada, Nick built an 18-year project management career helping big brands and Fortune 500 companies launch and scale hundreds of multi-million-dollar products and services.</p>
+    <p>Today he helps aspiring professionals learn from his early mistakes so they can build a project management career faster than he did. He started the Launchpad because breaking into PM has become overcomplicated and expensive, and it doesn't have to be either.</p>
+    <div class="stats">
+      <div class="card stat"><b>18</b><span>years as a PM</span></div>
+      <div class="card stat"><b>$150MM+</b><span>in managed projects</span></div>
+      <div class="card stat"><b>500+</b><span>projects managed</span></div>
+      <div class="card stat"><b>700+</b><span>people managed</span></div>
+      <div class="card stat"><b>500+</b><span>interviews</span></div>
+      <div class="card stat"><b>6+</b><span>years as a PM coach</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- STUDENTS -->
+<section><div class="wrap">
+  <div class="center"><p class="eyebrow">Student stories</p><h2>Real people, real results</h2><p class="sub">Testimonials shared in video, live from our weekly calls, and through direct chat.</p></div>
+  <div class="vids" id="pmr-vids"></div>
+  <div class="masonry" id="pmr-proof"></div>
+</div></section>
+
+<!-- PRESS ARTICLES -->
+<section><div class="wrap">
+  <div class="center"><p class="eyebrow">In the press</p><h2>As featured in</h2></div>
+  <div class="masonry" id="pmr-press"></div>
+</div></section>
+
+<!-- FINAL -->
+<section class="final"><div class="wrap"><div class="card">
+  <p class="eyebrow">The PM Launchpad</p>
+  <h2>Start building real PM skills this week</h2>
+  <p class="lede" style="margin-bottom:26px">Learn at a steady pace, ask Nick your questions live every week, and see how real project management comes together.</p>
+  <a class="btn" href="https://whop.com/checkout/plan_WIY7rzmM0HJyq">Start my free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="price-line" style="margin-top:16px;font-size:15px">7-day free trial, then <b>$69/month</b></p>
+</div></div></section>
+
+<div class="sticky"><div class="t"><b>The PM Launchpad</b>7-day free trial, then $69/mo</div><a class="btn" href="https://whop.com/checkout/plan_WIY7rzmM0HJyq">Start free trial</a></div>
+</div>
