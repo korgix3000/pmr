@@ -99,7 +99,7 @@ def build(plan,vii,fn):
 <script>
 (function(){var n=0;(function go(){if(!window.WhopElements){if(n++<75)setTimeout(go,200);return}
 var box=document.getElementById('pmr-checkout');if(!box||box.children.length)return;
-window.WhopElements().checkout.create({plan:'%s',returnUrl:'https://projectmanagementrevolution.com/congratsandwelcomeacceleratorfullprogram-9264',onComplete:function(){location.href='/congratsandwelcomeacceleratorfullprogram-9264?status=succeeded'}}).create('checkout').mount('#pmr-checkout');})();})();
+window.WhopElements().checkout.create({plan:'%s',returnUrl:'https://projectmanagementrevolution.com/welcome-accelerator',onComplete:function(){location.href='/welcome-accelerator?status=succeeded'}}).create('checkout').mount('#pmr-checkout');})();})();
 </script>'''%plan
     open(fn,'w').write(page(body,tail))
 build('plan_lC0RHp9VgzAXy',True,'acc_checkout7k.html')
