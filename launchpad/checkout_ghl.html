@@ -70,3 +70,21 @@ window.WhopElements().checkout.create({plan:'plan_WIY7rzmM0HJyq',returnUrl:'http
 </script>
 <script>(function(){var h=document.querySelector('#pmr-co h1');if(h)h.innerHTML='Start your <span style="white-space:nowrap">7-day</span> free trial';})();</script>
 <script>(function(){var u=document.querySelector('#pmr-co ul');if(u)u.innerHTML='<li>Nick\'s roadmap to getting there</li><li>Full video course, 20+ hours</li><li>Agile, Waterfall &amp; Hybrid templates</li><li>Weekly 1-hour live Q&amp;A with Nick</li><li>Monthly 1-hour live workshop</li><li>24/7 community support</li><li><b>24/7 Virtual Nick</b>, an AI trained on almost everything Nick knows about PM</li><li>Free support calls, merchandise and perks</li>';var l=document.querySelector('#pmr-co .lede');if(l)l.textContent='Get instant access to Nick\'s roadmap, 20+ hours of training, templates, 24/7 Virtual Nick and the weekly live Q&A.';})();</script>
+<style>
+#pmr-co .proof{margin:0 0 22px}
+#pmr-co .proof .ttl{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+#pmr-co .pc{display:flex;gap:14px;align-items:center;padding:12px 14px;margin-bottom:10px}
+#pmr-co .pc img{width:54px;height:54px;border-radius:50%;object-fit:cover;flex:none;border:2px solid rgba(56,163,255,.5)}
+#pmr-co .pc b{display:block;color:var(--hi);font-size:15px}
+#pmr-co .pc span{color:var(--blue);font-weight:700;font-size:14px}
+#pmr-co .proof-m{display:none;margin-top:22px}
+@media (max-width:640px){#pmr-co .proof-m{display:block}}
+</style>
+<script>
+(function(){var B='https://cdn.jsdelivr.net/gh/korgix3000/pmr@d52f7b9f3a66afea436525debcb9101b02eb3ba5/launchpad/img/';
+var P=[['vadim','Vadim','Landed a PM job in 18 weeks'],['tom','Tom','Engineer to PM in 20 weeks'],['naveen','Naveen','Business analyst to PM in 27 weeks']];
+function block(cls){var d=document.createElement('div');d.className=cls;var h='<p class="ttl">Students in Nick\'s programs</p>';P.forEach(function(p){h+='<div class="card pc"><img alt="'+p[1]+'" src="'+B+p[0]+'.jpg"><div><b>'+p[1]+'</b><span>'+p[2]+'</span></div></div>'});d.innerHTML=h;return d}
+var pr=document.querySelector('#pmr-co .price');if(pr&&!document.querySelector('#pmr-co .proof')){pr.parentNode.insertBefore(block('proof side-extra'),pr.nextSibling)}
+var f=document.querySelector('#pmr-co .secure');if(f&&!document.querySelector('#pmr-co .proof-m')){f.parentNode.insertBefore(block('proof proof-m'),f.nextSibling)}
+})();
+</script>
