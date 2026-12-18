@@ -48,7 +48,7 @@ tq=[("Naveen","naveen","I have been looking for something that is practical, and
 ("Tom","tom","In 2019 I wanted to change my career from being an IT engineer to becoming a project manager. Luckily I found this training which actually coached me how to manage everything, and landed me a job."),
 ("Lorena",None,"Having been initially an accidental project manager and now in the career for 8 years working on waterfall projects, I wanted to get up to speed on agile and hybrid projects. This training was the game changer."),
 ("Vadim","vadim","This training gave me the exact A to Z of how to manage any project. Hands-on training with templates, project simulators, and much more is what I needed in order to transition into this career. This has it all.")]
-IMG='https://cdn.jsdelivr.net/gh/korgix3000/pmr@d52f7b9f3a66afea436525debcb9101b02eb3ba5/launchpad/img/%s.jpg'
+IMG='https://raw.githubusercontent.com/korgix3000/pmr/d52f7b9f3a66afea436525debcb9101b02eb3ba5/launchpad/img/%s.jpg'
 def card(t,p,l):
     s='<div class="card"><h3>%s</h3>'%E(t)
     if p: s+='<p>%s</p>'%E(p)
