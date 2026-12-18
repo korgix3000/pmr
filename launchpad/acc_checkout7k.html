@@ -111,6 +111,7 @@
 #pmr-ac .vslv .slot{border-radius:12px;overflow:hidden;background:#06101f}
 #pmr-ac .cogrid{text-align:left;display:grid;grid-template-columns:1fr 460px;gap:44px;align-items:start;margin-top:10px}
 #pmr-ac .cogrid>*{min-width:0}
+#pmr-ac .cogrid{grid-template-areas:'intro form' 'det form'}#pmr-ac .co-intro{grid-area:intro}#pmr-ac .co-det{grid-area:det}#pmr-ac .co-form{grid-area:form;position:sticky;top:20px}
 #pmr-ac .inc{list-style:none;padding:0;margin:18px 0 24px}
 #pmr-ac .inc li{padding:8px 0 8px 32px;position:relative;color:var(--hi);font-size:15.5px;font-weight:600}
 #pmr-ac .inc li::before{content:"";position:absolute;left:0;top:11px;width:20px;height:20px;border-radius:6px;background:rgba(56,163,255,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338a3ff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
@@ -137,22 +138,24 @@
 #pmr-ac .mods .a b{color:var(--hi)}
 #pmr-ac .guar{max-width:820px;margin:0 auto;padding:34px 30px;background:linear-gradient(180deg,rgba(28,70,140,.55),rgba(15,34,68,.8))}
 #pmr-ac .guar p{color:var(--hi)}
-@media (max-width:900px){#pmr-ac .steps4{grid-template-columns:repeat(2,1fr)}#pmr-ac .cogrid{grid-template-columns:1fr;gap:26px}#pmr-ac .coform{max-width:520px;width:100%;margin:0 auto}}
+@media (max-width:900px){#pmr-ac .steps4{grid-template-columns:repeat(2,1fr)}#pmr-ac .cogrid{grid-template-columns:1fr;gap:26px;grid-template-areas:'intro' 'form' 'det'}#pmr-ac .co-form{position:static}#pmr-ac .coform{max-width:520px;width:100%;margin:0 auto}}
 @media (max-width:640px){#pmr-ac .steps4,#pmr-ac .hw,#pmr-ac .feats{grid-template-columns:1fr}#pmr-ac .foot{padding-bottom:40px}}
 </style><section class="top" style="padding-bottom:50px"><div class="wrap">
 <div class="brand" style="text-align:left">PROJECT MANAGEMENT REVOLUTION</div>
 <div class="cogrid">
-<div>
+<div class="co-intro">
 <p class="eyebrow">Project Management Accelerator</p>
 <h1 style="text-align:left">Become a $100K+ PM</h1>
 <p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role, with Nick and the team coaching you until you land the job.</p>
+</div>
+<div class="co-form">
+<div class="coform" id="pmr-checkout"></div>
+<p class="secure">Secure checkout powered by Whop</p>
+</div>
+<div class="co-det">
 <p class="eyebrow" style="margin-top:26px;text-align:left">What's included</p>
 <ul class="inc"><li>Welcome onboarding call</li><li>Transition to a 6-figure career</li><li>1 hr/week 1-on-1 coaching with a senior PM (based on a 90-day period)</li><li>Waterfall and Agile project simulators</li><li>Your 12-page personality report</li><li>Mastering personalities and yourself</li><li>Master project management tools</li><li>Your first 90 days as a PM</li><li>Weekly LIVE workshop and Q&amp;A</li><li>132 hours of weekly workshop and Q&amp;A calls</li><li>Full MS Project 2021 license ($670 value)</li><li>How to: resume, interview, land a job</li><li>Virtual interactive interviews</li></ul>
 <div class="card coach"><img alt="Nick Stekovic" src="https://files.leadconnectorhq.com/file/68bfb976a2027bada6629583/nickstekovicmainpage4.png"><p><b>Nick Stekovic</b>18 years as a project manager, 500+ projects managed</p></div>
-</div>
-<div>
-<div class="coform" id="pmr-checkout"></div>
-<p class="secure">Secure checkout powered by Whop</p>
 </div>
 </div></div></section>
 <section><div class="wrap">

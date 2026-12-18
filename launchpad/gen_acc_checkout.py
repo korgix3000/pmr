@@ -59,17 +59,19 @@ def build(plan,vii,fn):
     body='''<section class="top" style="padding-bottom:50px"><div class="wrap">
 <div class="brand" style="text-align:left">PROJECT MANAGEMENT REVOLUTION</div>
 <div class="cogrid">
-<div>
+<div class="co-intro">
 <p class="eyebrow">Project Management Accelerator</p>
 <h1 style="text-align:left">Become a $100K+ PM</h1>
 <p class="lede" style="margin-left:0;text-align:left">Everything you need to go from where you are today to your first project manager role, with Nick and the team coaching you until you land the job.</p>
+</div>
+<div class="co-form">
+<div class="coform" id="pmr-checkout"></div>
+<p class="secure">Secure checkout powered by Whop</p>
+</div>
+<div class="co-det">
 <p class="eyebrow" style="margin-top:26px;text-align:left">What's included</p>
 <ul class="inc">'''+''.join('<li>%s</li>'%E(t) for t in short)+'''</ul>
 <div class="card coach"><img alt="Nick Stekovic" src="https://files.leadconnectorhq.com/file/68bfb976a2027bada6629583/nickstekovicmainpage4.png"><p><b>Nick Stekovic</b>18 years as a project manager, 500+ projects managed</p></div>
-</div>
-<div>
-<div class="coform" id="pmr-checkout"></div>
-<p class="secure">Secure checkout powered by Whop</p>
 </div>
 </div></div></section>
 <section><div class="wrap">
