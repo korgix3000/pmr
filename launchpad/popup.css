@@ -1,0 +1,27 @@
+#overlay.show{background:rgba(4,10,24,.78) !important;backdrop-filter:blur(4px)}
+[id^=hl_main_popup]{background:linear-gradient(180deg,#13305f 0%,#0c1f40 55%,#0a1833 100%) !important;border:1px solid rgba(56,163,255,.35) !important;border-radius:20px !important;box-shadow:0 30px 90px rgba(0,0,0,.6) !important;font-family:Montserrat,system-ui,sans-serif !important;width:min(560px,94vw) !important;max-width:94vw !important;padding:30px 26px 26px !important;overflow:hidden}
+[id^=hl_main_popup] > .bg,[id^=hl_main_popup] .bg{background-image:none !important;background-color:transparent !important}
+[id^=hl_main_popup] *{font-family:Montserrat,system-ui,sans-serif !important}
+[id^=hl_main_popup] .c-sub-heading:first-of-type,[id^=hl_main_popup] .c-sub-heading:first-child{}
+[id^=hl_main_popup] .c-sub-heading *{color:#f2f8ff !important;line-height:1.2 !important}
+[id^=hl_main_popup] .sub-heading-T3RgL_nPp8 *{color:#38a3ff !important;font-size:13px !important;font-weight:800 !important;letter-spacing:.16em !important;text-transform:uppercase !important}
+[id^=hl_main_popup] .sub-heading-pnoVpM5W1L *{font-size:26px !important;font-weight:900 !important;margin-top:6px !important}
+[id^=hl_main_popup] .c-paragraph *{color:#9ab8da !important;font-size:15px !important;line-height:1.5 !important}
+[id^=hl_main_popup] .c-form,[id^=hl_main_popup] .ghl-form-wrap,[id^=hl_main_popup] .form-builder--wrap,[id^=hl_main_popup] .hl_form-builder--main{background:transparent !important;border:0 !important;box-shadow:none !important;padding:0 !important}
+[id^=hl_main_popup] .c-form{margin-top:10px !important}
+[id^=hl_main_popup] .field-label,[id^=hl_main_popup] label{color:#d6e7fb !important;font-size:13.5px !important;font-weight:700 !important}
+[id^=hl_main_popup] .form-control,[id^=hl_main_popup] input[type=text],[id^=hl_main_popup] input[type=tel],[id^=hl_main_popup] input[type=email],[id^=hl_main_popup] textarea{background:rgba(6,16,31,.75) !important;border:1px solid rgba(56,163,255,.35) !important;color:#f2f8ff !important;border-radius:12px !important;padding:12px 14px !important;font-size:15px !important;box-shadow:none !important}
+[id^=hl_main_popup] .email-input-wrapper,[id^=hl_main_popup] .phone-input{background:transparent !important;border:0 !important}
+[id^=hl_main_popup] .email-input-wrapper .form-control,[id^=hl_main_popup] .email-input-wrapper input{padding-left:40px !important}
+[id^=hl_main_popup] input::placeholder,[id^=hl_main_popup] textarea::placeholder{color:#6f8db3 !important;opacity:1 !important}
+[id^=hl_main_popup] input:focus,[id^=hl_main_popup] textarea:focus{outline:none !important;border-color:#38a3ff !important;box-shadow:0 0 0 3px rgba(56,163,255,.25) !important}
+[id^=hl_main_popup] svg{color:#9ab8da !important;stroke:#9ab8da}
+[id^=hl_main_popup] .option-radio{color:#f2f8ff !important;background:rgba(56,163,255,.06);border:1px solid rgba(56,163,255,.22) !important;border-radius:10px !important;padding:9px 12px !important;margin:0 0 8px !important;display:flex !important;align-items:center;gap:6px}
+[id^=hl_main_popup] .option-radio label{color:#f2f8ff !important;font-weight:600 !important;margin:0 !important}
+[id^=hl_main_popup] input[type=radio]{accent-color:#38a3ff}
+[id^=hl_main_popup] .btn{background:linear-gradient(180deg,#45adff,#1f7fe0) !important;color:#fff !important;border-radius:14px !important;padding:15px 20px !important;font-weight:900 !important;letter-spacing:.06em !important;text-transform:uppercase !important;font-size:16px !important;box-shadow:0 14px 40px rgba(56,163,255,.35) !important;width:100% !important;border:0 !important}
+[id^=hl_main_popup] .btn *{color:#fff !important;font-weight:900 !important}
+[id^=hl_main_popup] .closeLPModal{color:#d6e7fb !important;background:rgba(56,163,255,.15) !important;border-radius:50% !important;opacity:1 !important;filter:none !important}
+[id^=hl_main_popup] .closeLPModal *{color:#d6e7fb !important;fill:#d6e7fb !important;stroke:#d6e7fb !important}
+[id^=hl_main_popup] .c-column,[id^=hl_main_popup] .c-row,[id^=hl_main_popup] .inner{background:transparent !important}
+[id^=hl_main_popup] .c-column > .inner,[id^=hl_main_popup] .c-row > .inner{border:0 !important}
