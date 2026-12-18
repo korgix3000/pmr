@@ -105,6 +105,7 @@ window.WhopElements().checkout.create({plan:'%s',returnUrl:'https://projectmanag
     open(fn,'w').write(page(body,tail))
 build('plan_lC0RHp9VgzAXy',True,'acc_checkout7k.html',True)
 build('plan_fVRr5K5pxubnd',False,'acc_checkout4k.html')
+build('plan_fVRr5K5pxubnd',True,'acc_checkout6k.html',True)
 import re
 for f in ['acc_checkout7k.html','acc_checkout4k.html','acc_survey.html','acc_booked.html']:
     s=open(f).read(); t=re.sub(r'<[^>]+>',' ',s)
