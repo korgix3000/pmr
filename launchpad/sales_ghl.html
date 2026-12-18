@@ -287,3 +287,7 @@ sec.parentNode.insertBefore(s,sec.nextSibling);
 })();
 </script>
 <style>#pmr-lp .hero{padding-top:22px}#pmr-lp .brand{margin-bottom:16px}@media (max-width:640px){#pmr-lp .hero{padding-top:16px}}</style>
+<script>
+(function(){var r=document.getElementById('pmr-lp');if(!r)return;var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var t=n.nodeValue;var u=t.replace(/Agile & Waterfall/g,'Agile, Waterfall & Hybrid').replace(/Agile and Waterfall/g,'Agile, Waterfall and Hybrid').replace(/Agile, Waterfall and core/g,'Agile, Waterfall, Hybrid and core');if(u!==t)n.nodeValue=u;}var c=r.querySelector('.chips');if(c&&!/Hybrid/.test(c.textContent)){var s=document.createElement('span');s.textContent='Hybrid';c.appendChild(s);}})();
+</script>
+<script>[].forEach.call(document.querySelectorAll('#pmr-lp a[href*="whop.com/checkout"]'),function(a){a.href='/pmlaunchpad-checkout'});</script>
