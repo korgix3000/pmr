@@ -13,6 +13,7 @@ inc=[("Welcome onboarding call","We'll look at your current life and devise a pl
 ("132 hours of weekly workshop and Q&A calls","Previously recorded weekly workshop and Q&A calls related to the program, with Nick sharing his experience on projects, resumes, interviews and personality mastery.",None),
 ("Full MS Project 2021 license ($670 value)","A lifetime license for Microsoft Project 2021 so you can practice all of the simulated projects we have prepared for you in this program, and master the tool used 99% of the time in project management.",None),
 ("How to: resume, interview, land a job",None,["3 hrs 1-on-1 resume writing by our team","3 hrs 1-on-1 interview coaching and job preparation","1 hr of job applications","12 guided modules on how and where to apply for jobs","How to write resumes using AI and Nick's 18-year experience to get interviews","Close interviews by mastering psychology, personalities and the art of persuasion"])]
+VN=("24/7 Virtual Nick","An AI trained on almost everything Nick knows about project management. Ask it anything, day or night, and get answers built on his 18 years of real projects.",None)
 VII=("Virtual interactive interviews","Practice answering real PM interview questions face-to-face with an interactive AI avatar so you build real confidence before talking to hiring managers.",None)
 mods=[("1. Theory and hands-on training",[
 ("Onboarding blueprint call with our expert team","Leverage our extensive experience guiding students to the finish line. We'll look at your current life and devise a plan for how you'll master the material, and when you'll be ready to start interviewing for your job. On average most students are ready in 20 to 24 weeks."),
@@ -53,8 +54,8 @@ def card(t,p,l):
     if p: s+='<p>%s</p>'%E(p)
     if l: s+='<ul>'+''.join('<li>%s</li>'%E(x) for x in l)+'</ul>'
     return s+'</div>'
-def build(plan,vii,fn):
-    items=inc+([VII] if vii else [])
+def build(plan,vii,fn,vn=False):
+    items=inc+([VII] if vii else [])+([VN] if vn else [])
     short=[t for t,_,_ in items]
     body='''<section class="top" style="padding-bottom:50px"><div class="wrap">
 <div class="brand" style="text-align:left">PROJECT MANAGEMENT REVOLUTION</div>
@@ -102,7 +103,7 @@ var box=document.getElementById('pmr-checkout');if(!box||box.children.length)ret
 window.WhopElements().checkout.create({plan:'%s',returnUrl:'https://projectmanagementrevolution.com/welcome-accelerator',onComplete:function(){location.href='/welcome-accelerator?status=succeeded'}}).create('checkout').mount('#pmr-checkout');})();})();
 </script>'''%plan
     open(fn,'w').write(page(body,tail))
-build('plan_lC0RHp9VgzAXy',True,'acc_checkout7k.html')
+build('plan_lC0RHp9VgzAXy',True,'acc_checkout7k.html',True)
 build('plan_fVRr5K5pxubnd',False,'acc_checkout4k.html')
 import re
 for f in ['acc_checkout7k.html','acc_checkout4k.html','acc_survey.html','acc_booked.html']:
