@@ -23,7 +23,7 @@ width:100vw;margin-left:calc(50% - 50vw);overflow:hidden}
 #pmr-lp .price-line{font-size:17px;color:var(--hi);font-weight:600;margin:22px 0 14px}
 #pmr-lp .price-line b{color:var(--blue)}
 #pmr-lp .micro{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:16px;font-size:14px;color:var(--mut)}
-#pmr-lp .micro span::before{content:"✓";color:var(--blue);font-weight:900;margin-right:7px}
+#pmr-lp .micro span::before{content:"\2713";color:var(--blue);font-weight:900;margin-right:7px}
 #pmr-lp .card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35),0 0 50px rgba(56,163,255,.06)}
 /* hero */
 #pmr-lp .hero{padding:64px 0 56px;text-align:center}
@@ -222,10 +222,13 @@ function place(){
 var ok=true, vsl=document.querySelector('[id^="vidalytics_embed_"]'), slot=document.getElementById('pmr-vsl');
 if(vsl&&slot&&!slot.contains(vsl)){slot.appendChild(vsl)} else if(!vsl) ok=false;
 var box=document.getElementById('pmr-vids');
-['video-nZ9E5Cc07w','video--BPtweUUtT','video-bL1JmcX1dh','video-lJZzSe2A3S'].forEach(function(id){
-var v=document.getElementById(id); if(!v){ok=false;return}
-if(box&&!box.contains(v)){v.classList.remove('desktop-only','mobile-only');var c=document.createElement('div');c.className='card';var sl=document.createElement('div');sl.className='slot';sl.appendChild(v);c.appendChild(sl);box.appendChild(c)}
-});
+if(box&&box.children.length<4){
+var all=[].slice.call(document.querySelectorAll('.c-video')).filter(function(e){return !box.contains(e)});
+var d=all.filter(function(e){return e.classList.contains('desktop-only')});
+var use=(d.length?d:all).slice(0,4-box.children.length);
+if(!use.length) ok=false;
+use.forEach(function(v){v.classList.remove('desktop-only','mobile-only');var c=document.createElement('div');c.className='card';var sl=document.createElement('div');sl.className='slot';sl.appendChild(v);c.appendChild(sl);box.appendChild(c)});
+}
 return ok;
 }
 var n=0;(function t(){if(!place()&&n++<40)setTimeout(t,250)})();
