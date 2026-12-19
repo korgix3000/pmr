@@ -5,7 +5,7 @@ MC_CSS='''<style>
 #pmr-ac .mcv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #pmr-ac .mcmeta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:18px;color:var(--mut);font-size:14px;font-weight:600}
 #pmr-ac .mcmeta b{color:var(--hi)}
-#pmr-ac .learn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+#pmr-ac .learn{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
 #pmr-ac .learn>*{min-width:0}
 #pmr-ac .learn .card{padding:24px}
 #pmr-ac .learn h3{font-size:18px;margin:12px 0 8px}
@@ -24,25 +24,34 @@ MC_CSS='''<style>
 #pmr-ac .next .inc{margin:12px 0 20px}
 #pmr-ac .next .btn{width:100%}
 #pmr-ac .next .ghost{background:transparent;border:1.5px solid var(--line);box-shadow:none;color:var(--hi) !important}
-@media (max-width:900px){#pmr-ac .learn,#pmr-ac .next{grid-template-columns:1fr}}
+@media (max-width:900px){#pmr-ac .learn{grid-template-columns:repeat(2,1fr)}#pmr-ac .next{grid-template-columns:1fr}}@media (max-width:640px){#pmr-ac .learn{grid-template-columns:1fr}}
 @media (max-width:640px){#pmr-ac .fit{grid-template-columns:1fr}}
+#pmr-ac .chaps{max-width:900px;margin:26px auto 0;padding:20px 20px 14px;text-align:left}
+#pmr-ac .chaps h3{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+#pmr-ac .chlist{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 18px}
+#pmr-ac .ch{all:unset;box-sizing:border-box;display:flex;gap:12px;align-items:baseline;padding:8px 10px;border-radius:10px;cursor:pointer;color:var(--hi);font-size:14.5px;font-weight:600;line-height:1.35;min-width:0}
+#pmr-ac .ch span{flex:none;min-width:52px;color:var(--blue);font-weight:800;font-variant-numeric:tabular-nums}
+#pmr-ac .ch:hover,#pmr-ac .ch:focus-visible{background:rgba(56,163,255,.12)}
+@media (max-width:640px){#pmr-ac .chlist{grid-template-columns:1fr}}
 </style>'''
 vid=lambda v,t,a,b:f'<div class="card vid"><div class="vw"><iframe src="https://player.vimeo.com/video/{v}?dnt=1" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="{t} testimonial"></iframe></div><div class="cap">{t}, {a}<span>{b}</span></div></div>'
 body=MC_CSS+'''<section class="hero"><div class="wrap">
 <div class="brand">PROJECT MANAGEMENT REVOLUTION</div>
 <p class="eyebrow">Free masterclass</p>
 <h1>Project management, <span class="hl">explained simply</span></h1>
-<p class="lede">New to project management, or just curious what the job is really like? In this free masterclass, Nick Stekovic breaks down the career, what the job expects of you and what a normal day as a project manager looks like.</p>
+<p class="lede">New to project management, or just curious what the job is really like? In this free masterclass, Nick Stekovic walks you through what the job is, how projects actually run, what a normal day looks like and how people get hired.</p>
 <div class="card mcv"><div class="vw"><iframe src="https://player.vimeo.com/video/1115441484?badge=0&amp;autopause=0&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" allowfullscreen title="PM Masterclass with Nick Stekovic"></iframe></div></div>
 <div class="mcmeta"><span><b>Free</b>, no sign-up</span><span><b>About 1 hr 48 min</b>, watch at your own pace</span><span><b>No experience</b> needed</span></div>
+<div class="card chaps"><h3>Jump to a chapter</h3><div class="chlist"><button type="button" class="ch" data-t="0"><span>0:00</span>Welcome and what this masterclass covers</button><button type="button" class="ch" data-t="313"><span>5:13</span>The usual path vs. what actually gets people hired</button><button type="button" class="ch" data-t="1642"><span>27:22</span>Who's Nick</button><button type="button" class="ch" data-t="1725"><span>28:45</span>What the role asks of you</button><button type="button" class="ch" data-t="1806"><span>30:06</span>What is project management?</button><button type="button" class="ch" data-t="2000"><span>33:20</span>Degrees, certificates and bootcamps: what they miss</button><button type="button" class="ch" data-t="2935"><span>48:55</span>What drives you: income and consulting</button><button type="button" class="ch" data-t="3151"><span>52:31</span>Working with people, personalities and pressure</button><button type="button" class="ch" data-t="3717"><span>1:01:57</span>How projects run: the PM role and responsibilities</button><button type="button" class="ch" data-t="4140"><span>1:09:00</span>Types of organizations you could work in</button><button type="button" class="ch" data-t="4386"><span>1:13:06</span>Waterfall vs Agile</button><button type="button" class="ch" data-t="4740"><span>1:19:00</span>The tools you will use</button><button type="button" class="ch" data-t="4927"><span>1:22:07</span>A day in the life of a project manager</button><button type="button" class="ch" data-t="5670"><span>1:34:30</span>Your resume, applying and interviews</button><button type="button" class="ch" data-t="6034"><span>1:40:34</span>What project managers earn</button><button type="button" class="ch" data-t="6160"><span>1:42:40</span>Where this career can take you, and next steps</button></div></div>
 <div class="cta" style="margin-top:28px"><a class="btn" href="https://projectmanagementrevolution.com/pmlaunchpad">Join the PM Launchpad<small>Learn the fundamentals step by step</small></a></div>
 </div></section>
 <section><div class="wrap">
 <div class="center"><p class="eyebrow">Inside the masterclass</p><h2>What you'll walk away with</h2></div>
 <div class="learn">
-<div class="card"><div class="n">1</div><h3>The career, broken down</h3><p>What a project manager actually is, where the role sits in a company and why every industry needs one.</p></div>
-<div class="card"><div class="n">2</div><h3>What the job expects</h3><p>What companies expect a project manager to handle, so you know exactly what you're aiming for.</p></div>
-<div class="card"><div class="n">3</div><h3>A normal day on the job</h3><p>What your day-to-day really looks like once you're in the role, beyond the textbook version.</p></div>
+<div class="card"><div class="n">1</div><h3>What the job really is</h3><p>What project management is, what a project manager is responsible for and the kinds of companies you could work in.</p></div>
+<div class="card"><div class="n">2</div><h3>How projects actually run</h3><p>Waterfall vs Agile in plain English, and the tools project managers use every day.</p></div>
+<div class="card"><div class="n">3</div><h3>A day in the life</h3><p>Nick walks you through a real project manager's day, from the first meeting to the status report.</p></div>
+<div class="card"><div class="n">4</div><h3>How people get hired</h3><p>What a strong resume looks like, how interviews work and what project managers earn in their first years.</p></div>
 </div>
 </div></section>
 <section><div class="wrap">
@@ -97,6 +106,6 @@ body=MC_CSS+'''<section class="hero"><div class="wrap">
 <details class="card"><summary>What should I do after watching?</summary><div class="a"><p>If you want to learn the fundamentals properly, start with the <a href="https://projectmanagementrevolution.com/pmlaunchpad" style="color:var(--blue)">PM Launchpad</a>. If you're already sure and want to be coached until you land a role, look at the <a href="https://projectmanagementrevolution.com/pmaccelerator" style="color:var(--blue)">PM Accelerator</a>.</p></div></details>
 </div></section>
 '''
-out=page(body,'<script>document.title="Free PM Masterclass | Project Management Revolution";</script>')
+out=page(body,'''<script>(function(){var f=document.querySelector('#pmr-ac .mcv iframe');if(!f)return;[].forEach.call(document.querySelectorAll('#pmr-ac .ch'),function(b){b.addEventListener('click',function(){var t=+b.getAttribute('data-t');var w=f.contentWindow;w.postMessage(JSON.stringify({method:'setCurrentTime',value:t}),'*');w.postMessage(JSON.stringify({method:'play'}),'*');f.scrollIntoView({behavior:'smooth',block:'center'})})})})();</script>'''+'<script>document.title="Free PM Masterclass | Project Management Revolution";</script>')
 open('masterclass.html','w').write(out)
 print(len(out))
