@@ -104,15 +104,7 @@ body=MC_CSS+'''<section class="hero"><div class="wrap">
 <p style="color:var(--mut);margin-top:12px">Best for people ready to make the switch now.</p>
 <a class="btn ghost" style="margin-top:18px" href="https://projectmanagementrevolution.com/pmaccelerator">See the PM Accelerator</a></div>
 </div>
-</div></section>
-<section style="padding-top:0"><div class="wrap">
-<div class="card optin"><div><p class="eyebrow" style="text-align:left">Free notes</p><h2>Get the masterclass notes</h2>
-<p>All the key points from the masterclass on one page: the five steps of a project, cost, time and scope, Waterfall vs Agile, a real day in the life, what PMs earn and how people get hired.</p>
-<p>Leave your name and email and the notes open right away. Nick will also send you a few short emails to help you take your next step.</p>
-<p class="small">No spam. Unsubscribe any time.</p></div>
-<div class="fbox"><iframe src="https://link.elite360.io/widget/form/MXXp0um8j7hMJJE1USyf" id="inline-MXXp0um8j7hMJJE1USyf" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="PMR Masterclass Notes Opt-in" data-height="250" data-layout-iframe-id="inline-MXXp0um8j7hMJJE1USyf" data-form-id="MXXp0um8j7hMJJE1USyf" title="PMR Masterclass Notes Opt-in"></iframe></div>
 </div>
-</div></section>
 <section><div class="wrap narrow">
 <div class="center" style="margin-bottom:28px"><p class="eyebrow">FAQ</p><h2>Questions people ask first</h2></div>
 <details class="card"><summary>Do I need any experience to watch this?</summary><div class="a"><p>No. The masterclass is made for people who are new to project management or just getting to know it.</p></div></details>
